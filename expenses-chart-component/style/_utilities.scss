@@ -1,0 +1,12 @@
+@mixin device($type){
+    @if $type  == mobile{
+        @media  (max-width:425px) {
+            @content;
+        }
+    }
+    @else if $type == tablet{
+        @media  (max-width: 1024px) {
+            @content;
+        }
+    }
+}
