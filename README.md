@@ -16,6 +16,7 @@ Desafios de frontend que fiz entre 2020 e 2023, a maioria do [Frontend Mentor](h
 | Huddle landing page | Frontend Mentor | 04/2020 | [abrir](https://vanderleicatione.github.io/frontend-challenges/huddle-landing-page/) | [huddle-landing-page/](huddle-landing-page/) |
 | Base Apparel coming soon | Frontend Mentor | 04–05/2020 | [abrir](https://vanderleicatione.github.io/frontend-challenges/based-apparel/) | [based-apparel/](based-apparel/) |
 | Pricing component with toggle | Frontend Mentor | 06/2020 | [abrir](https://vanderleicatione.github.io/frontend-challenges/pricing-component/) | [pricing-component/](pricing-component/) |
+| CashForce (landing page de e-book) | Estudo | 08/2020 | [abrir](https://vanderleicatione.github.io/frontend-challenges/cashforce/) | [cashforce/](cashforce/) |
 | Project tracking intro | Frontend Mentor | 06/2020–01/2023 | [abrir](https://vanderleicatione.github.io/frontend-challenges/tracking-intro/) | [tracking-intro/](tracking-intro/) |
 | Profile card component | Frontend Mentor | 01/2023 | [abrir](https://vanderleicatione.github.io/frontend-challenges/profile-card-component/) | [profile-card-component/](profile-card-component/) |
 | QR code component | Frontend Mentor | 01/2023 | [abrir](https://vanderleicatione.github.io/frontend-challenges/qr-code-component/) | [qr-code-component/](qr-code-component/) |
@@ -26,7 +27,8 @@ Desafios de frontend que fiz entre 2020 e 2023, a maioria do [Frontend Mentor](h
 
 1. **O formulário de contato do Bikcraft não funciona no GitHub Pages.** Ele depende de PHP (`enviar.php` com PHPMailer), que o Pages não executa. O resto do site funciona.
 2. **O `enviar.php` do Bikcraft está sem senha de propósito.** A senha que existia no repositório original foi removida de todo o histórico antes da importação.
-3. **O Expenses chart carrega o Highcharts de uma CDN.** Sem internet, o gráfico não aparece.
+3. **O formulário do CashForce não envia nada.** O `<form>` não tem `action`; a página é só o layout da landing page.
+4. **O Expenses chart carrega o Highcharts de uma CDN.** Sem internet, o gráfico não aparece.
 
 ## Estrutura
 
